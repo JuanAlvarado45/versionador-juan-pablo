@@ -1,0 +1,324 @@
+<div class="content-wrapper req-analysis-page">
+    
+    <div class="terminal-header">
+        <div class="terminal-controls">
+            <span class="control red"></span>
+            <span class="control yellow"></span>
+            <span class="control green"></span>
+        </div>
+        <h1><span class="command-prompt">></span> Técnicas_de_Análisis.exe</h1>
+        <p class="terminal-subtitle">Desglosando la complejidad: De la necesidad abstracta a la especificación técnica.</p>
+    </div>
+
+    <div class="system-status-panel">
+        <div class="status-item">
+            <span class="label">PROCESO:</span>
+            <span class="value">INGENIERÍA DE REQUISITOS</span>
+        </div>
+        <div class="status-item">
+            <span class="label">OBJETIVO:</span>
+            <span class="value">DETECTAR & DESCOMPONER</span>
+        </div>
+        <div class="status-description">
+            <p>El análisis no es solo "tomar nota". Es el proceso de descomponer las necesidades del usuario en componentes lógicos para detectar ambigüedades antes de escribir una sola línea de código.</p>
+        </div>
+    </div>
+
+    <div class="modules-grid">
+        
+        <div class="tech-module">
+            <div class="module-header">
+                <i class="fas fa-sitemap"></i>
+                <h3>01. DESCOMPOSICIÓN_FUNCIONAL</h3>
+            </div>
+            <div class="module-body">
+                <p>Divide y vencerás. Consiste en tomar una función compleja y romperla en sub-procesos más pequeños hasta llegar a un nivel atómico.</p>
+                <div class="code-snippet">
+                    Sistema > Módulo Ventas > Registrar Pedido > Validar Stock
+                </div>
+            </div>
+        </div>
+
+        <div class="tech-module">
+            <div class="module-header">
+                <i class="fas fa-desktop"></i>
+                <h3>02. PROTOTIPADO (UX/UI)</h3>
+            </div>
+            <div class="module-body">
+                <p>Para usuarios que necesitan "ver para creer". Se crean maquetas visuales (Mockups) que permiten validar la navegación y el flujo antes de programar.</p>
+                <ul class="tech-list">
+                    <li><i class="fas fa-check"></i> Reduce el riesgo de rechazo.</li>
+                    <li><i class="fas fa-check"></i> Aclara requisitos de interfaz.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="tech-module highlight-module">
+            <div class="module-header">
+                <i class="fas fa-users-cog"></i>
+                <h3>03. CASOS_DE_USO (UML)</h3>
+            </div>
+            <div class="module-body">
+                <p>Enfocado en la interacción. Describe paso a paso cómo un <strong>Actor</strong> interactúa con el sistema para lograr una meta específica.</p>
+                <div class="use-case-box">
+                    <strong>Actor:</strong> Cliente<br>
+                    <strong>Acción:</strong> Solicitar Préstamo<br>
+                    <strong>Resultado:</strong> Aprobación/Rechazo
+                </div>
+            </div>
+        </div>
+
+        <div class="tech-module">
+            <div class="module-header">
+                <i class="fas fa-database"></i>
+                <h3>04. MODELADO_ER_&_DFD</h3>
+            </div>
+            <div class="module-body">
+                <p><strong>Entidad-Relación:</strong> Define la estructura de la base de datos y cómo se relacionan los datos entre sí.</p>
+                <p><strong>Diagrama de Flujo de Datos (DFD):</strong> Muestra cómo viaja la información a través de los procesos del sistema.</p>
+            </div>
+        </div>
+        
+        <div class="tech-module">
+            <div class="module-header">
+                <i class="fas fa-sync-alt"></i>
+                <h3>05. TRANSICIÓN_DE_ESTADOS</h3>
+            </div>
+            <div class="module-body">
+                <p>Ideal para sistemas reactivos. Define los cambios de estado de un objeto (ej: una factura) según eventos específicos.</p>
+                <div class="state-flow">
+                    <span class="state">Borrador</span> <i class="fas fa-arrow-right"></i> 
+                    <span class="state">Emitida</span> <i class="fas fa-arrow-right"></i> 
+                    <span class="state">Pagada</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="tech-module">
+            <div class="module-header">
+                <i class="fas fa-file-alt"></i>
+                <h3>06. ESPECIFICACIÓN_TEXTUAL</h3>
+            </div>
+            <div class="module-body">
+                <p>El método clásico. Uso de lenguaje natural formal para describir requisitos. Debe ser inequívoco.</p>
+                <div class="code-snippet text-warning">
+                    "El sistema deberá [Acción] cuando [Condición]..."
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="quality-check-bar">
+        <h3><i class="fas fa-clipboard-check"></i> CRITERIOS DE CALIDAD (SMART)</h3>
+        <div class="check-grid">
+            <div class="check-item">Específico</div>
+            <div class="check-item">Medible</div>
+            <div class="check-item">Alcanzable</div>
+            <div class="check-item">Realista</div>
+            <div class="check-item">Trazeable</div>
+        </div>
+    </div>
+
+</div>
+
+<style>
+    /* --- TEMA: BLUEPRINT / DARK MODE IDE --- */
+    
+    .req-analysis-page {
+        background-color: #1e272e; /* Fondo oscuro gris/azulado */
+        color: #d2dae2;
+        font-family: 'Consolas', 'Monaco', 'Courier New', monospace; /* Fuente técnica */
+        padding: 30px;
+        border-radius: 8px;
+    }
+
+    /* 1. Terminal Header */
+    .terminal-header {
+        background-color: #000;
+        padding: 20px;
+        border-radius: 10px;
+        border: 1px solid #485460;
+        margin-bottom: 30px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    .terminal-controls {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 15px;
+    }
+
+    .control { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+    .red { background-color: #ff5e57; }
+    .yellow { background-color: #ffdd59; }
+    .green { background-color: #0be881; }
+
+    .terminal-header h1 {
+        color: #0be881; /* Verde terminal */
+        margin: 0;
+        font-size: 1.8em;
+        letter-spacing: -1px;
+    }
+
+    .command-prompt { margin-right: 10px; animation: blink 1s infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .terminal-subtitle {
+        color: #808e9b;
+        margin-top: 10px;
+        font-family: sans-serif;
+    }
+
+    /* 2. System Status Panel */
+    .system-status-panel {
+        background-color: #2f3640;
+        padding: 20px;
+        border-left: 5px solid #0984e3;
+        margin-bottom: 40px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .status-item {
+        display: flex;
+        flex-direction: column;
+        margin-right: 30px;
+    }
+
+    .status-item .label { font-size: 0.7em; color: #808e9b; letter-spacing: 1px; }
+    .status-item .value { font-size: 1.2em; color: #fff; font-weight: bold; }
+    
+    .status-description {
+        flex: 1;
+        font-family: sans-serif;
+        color: #d2dae2;
+        font-size: 0.95em;
+        padding-left: 20px;
+        border-left: 1px solid #485460;
+    }
+
+    /* 3. Modules Grid */
+    .modules-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+        margin-bottom: 40px;
+    }
+
+    .tech-module {
+        background-color: #2f3640;
+        border: 1px solid #485460;
+        border-radius: 6px;
+        overflow: hidden;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .tech-module:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        border-color: #0be881;
+    }
+
+    .module-header {
+        background-color: #353b48;
+        padding: 15px;
+        border-bottom: 1px solid #485460;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .module-header i { color: #0984e3; }
+    .module-header h3 { margin: 0; font-size: 1em; color: #fff; }
+
+    .module-body {
+        padding: 20px;
+        font-family: sans-serif;
+        font-size: 0.95em;
+        line-height: 1.6;
+    }
+
+    /* Elementos internos de los módulos */
+    .code-snippet {
+        background-color: #1e272e;
+        padding: 10px;
+        border-radius: 4px;
+        font-family: monospace;
+        font-size: 0.85em;
+        margin-top: 10px;
+        color: #00d2d3;
+        border-left: 3px solid #00d2d3;
+    }
+
+    .text-warning { color: #ffdd59; border-color: #ffdd59; }
+
+    .use-case-box {
+        background-color: rgba(9, 132, 227, 0.1);
+        padding: 10px;
+        border-radius: 4px;
+        margin-top: 10px;
+        font-size: 0.9em;
+    }
+
+    .state-flow {
+        margin-top: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 0.8em;
+    }
+    .state {
+        background-color: #485460;
+        padding: 4px 8px;
+        border-radius: 4px;
+        color: #fff;
+    }
+    .state-flow i { color: #808e9b; }
+
+    .highlight-module { border-color: #0984e3; } /* Resaltar Casos de Uso */
+
+    .tech-list {
+        list-style: none;
+        padding: 0;
+        margin: 10px 0 0 0;
+    }
+    .tech-list li { margin-bottom: 5px; font-size: 0.9em; }
+    .tech-list i { color: #0be881; margin-right: 5px; }
+
+    /* 4. Quality Footer */
+    .quality-check-bar {
+        background: linear-gradient(45deg, #0984e3, #00d2d3);
+        padding: 20px;
+        border-radius: 8px;
+        text-align: center;
+        color: #fff;
+    }
+
+    .quality-check-bar h3 { margin: 0 0 15px 0; font-family: monospace; }
+
+    .check-grid {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .check-item {
+        background-color: rgba(0,0,0,0.2);
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-weight: bold;
+        font-family: sans-serif;
+        font-size: 0.9em;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+        .system-status-panel { flex-direction: column; align-items: flex-start; }
+        .status-description { border-left: none; padding-left: 0; padding-top: 10px; border-top: 1px solid #485460; }
+        .check-grid { flex-direction: column; gap: 10px; }
+    }
+</style>

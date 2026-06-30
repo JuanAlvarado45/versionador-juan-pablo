@@ -1,0 +1,191 @@
+<div class="content-wrapper business-models-page">
+    
+    <div class="bm-hero">
+        <div class="bm-hero-content">
+            <h1><i class="fas fa-cubes"></i> Modelos de Negocio</h1>
+            <p class="hero-subtitle">El plano maestro que define cómo tu empresa crea, entrega y captura valor.</p>
+        </div>
+    </div>
+
+    <div class="bm-section-container">
+        <div class="bm-definition-box">
+            <h3>¿Qué es un Modelo de Negocio?</h3>
+            <p>Es la <strong>estructura conceptual</strong> que valida la viabilidad de una organización. Responde a: ¿Quién es el cliente?, ¿Qué valor ofrecemos? y ¿Cómo generamos ingresos?</p>
+        </div>
+
+        <div class="bm-pillars-grid">
+            <div class="pillar-item">
+                <div class="pillar-icon"><i class="fas fa-users"></i></div>
+                <h4>Clientes</h4>
+            </div>
+            <div class="pillar-item">
+                <div class="pillar-icon"><i class="fas fa-box-open"></i></div>
+                <h4>Producto</h4>
+            </div>
+            <div class="pillar-item">
+                <div class="pillar-icon"><i class="fas fa-network-wired"></i></div>
+                <h4>Infraestructura</h4>
+            </div>
+            <div class="pillar-item">
+                <div class="pillar-icon"><i class="fas fa-coins"></i></div>
+                <h4>Finanzas</h4>
+            </div>
+        </div>
+    </div>
+
+    <div class="bm-category-header">
+        <h2><i class="fas fa-store-alt"></i> Modelos Físicos</h2>
+    </div>
+    
+    <div class="bm-cards-grid">
+        <div class="bm-card">
+            <div class="bm-card-top"></div>
+            <div class="bm-card-body">
+                <div class="bm-icon-circle"><i class="fas fa-industry"></i></div>
+                <h3>Fabricante</h3>
+                <p>Transforma materias primas en productos para venta.</p>
+                <div class="bm-examples"><span class="bm-tag">Ford</span></div>
+            </div>
+        </div>
+        <div class="bm-card">
+            <div class="bm-card-top"></div>
+            <div class="bm-card-body">
+                <div class="bm-icon-circle"><i class="fas fa-truck-loading"></i></div>
+                <h3>Distribuidor</h3>
+                <p>Compra al fabricante y coloca el producto en el mercado.</p>
+                <div class="bm-examples"><span class="bm-tag">Concesionarios</span></div>
+            </div>
+        </div>
+        <div class="bm-card">
+            <div class="bm-card-top"></div>
+            <div class="bm-card-body">
+                <div class="bm-icon-circle"><i class="fas fa-shopping-bag"></i></div>
+                <h3>Retailer</h3>
+                <p>Vende directamente al consumidor final.</p>
+                <div class="bm-examples"><span class="bm-tag">Amazon</span></div>
+            </div>
+        </div>
+        <div class="bm-card">
+            <div class="bm-card-top"></div>
+            <div class="bm-card-body">
+                <div class="bm-icon-circle"><i class="fas fa-handshake"></i></div>
+                <h3>Franquicia</h3>
+                <p>Usa marca y modelo probado pagando regalías.</p>
+                <div class="bm-examples"><span class="bm-tag">McDonald's</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bm-category-header modern-header">
+        <h2><i class="fas fa-wifi"></i> Modelos Digitales</h2>
+    </div>
+
+    <div class="bm-cards-grid">
+        <div class="bm-card modern-card">
+            <div class="bm-card-body">
+                <div class="bm-header-flex">
+                    <h3>E-commerce</h3>
+                    <i class="fas fa-laptop bm-corner-icon"></i>
+                </div>
+                <p>Venta exclusiva en línea.</p>
+            </div>
+        </div>
+        <div class="bm-card modern-card">
+            <div class="bm-card-body">
+                <div class="bm-header-flex">
+                    <h3>Freemium</h3>
+                    <i class="fas fa-unlock-alt bm-corner-icon"></i>
+                </div>
+                <p>Básico gratis + Funciones de pago.</p>
+                <div class="bm-examples-text">Ej: Spotify</div>
+            </div>
+        </div>
+        <div class="bm-card modern-card">
+            <div class="bm-card-body">
+                <div class="bm-header-flex">
+                    <h3>Agregador</h3>
+                    <i class="fas fa-layer-group bm-corner-icon"></i>
+                </div>
+                <p>Reúne proveedores y cobra comisión.</p>
+                <div class="bm-examples-text">Ej: Uber</div>
+            </div>
+        </div>
+        <div class="bm-card modern-card">
+            <div class="bm-card-body">
+                <div class="bm-header-flex">
+                    <h3>Publicidad</h3>
+                    <i class="fas fa-ad bm-corner-icon"></i>
+                </div>
+                <p>Gratis para usuario, pagado por ads.</p>
+                <div class="bm-examples-text">Ej: YouTube</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* --- ESTILOS: MODELOS DE NEGOCIO --- */
+    .business-models-page { font-family: 'Segoe UI', sans-serif; color: #e0e0e0; }
+
+    /* 1. TARJETAS OSCURAS Y ANIMACIÓN */
+    .bm-card {
+        background-color: #1f2937; /* Fondo oscuro (Corrige el problema blanco) */
+        color: #ffffff;
+        border: 1px solid #374151;
+        border-radius: 8px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        
+        /* Solo estas tarjetas se animan */
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        cursor: default;
+    }
+
+    .bm-card:hover {
+        transform: translateY(-8px); /* Elevación */
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+        border-color: #4b5563;
+        z-index: 2;
+    }
+
+    /* Estilos Internos Tarjetas Físicas */
+    .bm-card-top { height: 5px; background: #3f51b5; }
+    .bm-card-body { padding: 20px; flex-grow: 1; text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .bm-icon-circle { font-size: 1.8em; color: #818cf8; margin-bottom: 10px; }
+    .bm-card h3 { margin: 5px 0 10px 0; color: #fff; font-size: 1.2em; }
+    .bm-card p { font-size: 0.95em; color: #d1d5db; margin-bottom: 15px; }
+    .bm-examples { margin-top: auto; padding-top: 10px; }
+    .bm-tag { background: #374151; color: #e5e7eb; padding: 4px 10px; border-radius: 4px; font-size: 0.8em; font-weight: bold; }
+
+    /* Estilos Internos Tarjetas Digitales (Modernas) */
+    .modern-card { border-left: 4px solid #009688; background-color: #1f2937; }
+    .modern-card .bm-card-body { align-items: flex-start; text-align: left; }
+    .bm-header-flex { display: flex; justify-content: space-between; width: 100%; align-items: center; margin-bottom: 10px; }
+    .modern-card h3 { margin: 0; color: #2dd4bf; font-size: 1.1em; }
+    .bm-corner-icon { color: #2dd4bf; font-size: 1.4em; opacity: 0.5; }
+    .bm-examples-text { font-size: 0.85em; color: #2dd4bf; margin-top: auto; font-weight: 600; padding-top: 5px; }
+
+    /* Hero & Pillars (Sin animación, modo oscuro) */
+    .bm-hero { background: linear-gradient(135deg, #312e81, #4338ca); color: white; padding: 30px 20px; text-align: center; border-radius: 0 0 20px 20px; margin-bottom: 40px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+    .bm-hero h1 { margin: 0; font-size: 2.2em; }
+    .hero-subtitle { opacity: 0.9; margin-top: 5px; }
+
+    .bm-definition-box { background: #1f2937; color: #fff; border-left: 5px solid #3f51b5; padding: 20px; margin-bottom: 30px; border-radius: 4px; border: 1px solid #374151; }
+    
+    .bm-pillars-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 15px; text-align: center; margin-bottom: 40px; }
+    .pillar-item { background: #1f2937; padding: 15px; border-radius: 10px; border: 1px solid #374151; color: white; }
+    .pillar-icon { width: 45px; height: 45px; background: #312e81; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 10px auto; font-size: 1.2em; }
+    .pillar-item h4 { margin: 0; font-size: 0.95em; }
+
+    /* Headers */
+    .bm-cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-bottom: 40px; }
+    .bm-category-header { border-bottom: 2px solid #374151; margin-bottom: 20px; padding-bottom: 5px; }
+    .bm-category-header h2 { color: #818cf8; font-size: 1.4em; margin: 0; }
+    .modern-header h2 { color: #2dd4bf; }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+        .bm-cards-grid { grid-template-columns: 1fr; }
+    }
+</style>

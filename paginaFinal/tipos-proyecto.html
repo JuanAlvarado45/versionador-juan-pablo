@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de Proyecto</title>
+    
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> 
+    
+    <style>
+        /* Estilos específicos para el contenido de Tipos de Proyecto */
+        .tipos-proyecto-content-wrapper {
+            font-family: Arial, sans-serif;
+            background-color: #3f4247; 
+            color: #e0e0e0; 
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            max-width: 900px;
+            /* Se usan los márgenes automáticos para que el layout principal lo posicione */
+            margin: 20px auto; 
+        }
+
+        .tipos-proyecto-content-wrapper h1 {
+            color: #ffffff;
+            font-size: 2.2em;
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #90caf9; /* Línea de contraste azul claro */
+        }
+
+        /* Contenedor de las tarjetas de proyectos */
+        .proyecto-card-container {
+            display: flex;
+            flex-direction: column; /* Diseño en columna vertical */
+            gap: 20px;
+        }
+
+        /* Estilo para cada tarjeta de proyecto */
+        .proyecto-card {
+            background-color: #4a4d52; /* Fondo de la tarjeta */
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        
+        .proyecto-card h2 {
+            color: #fdd835; /* Título principal de la tarjeta en amarillo */
+            font-size: 1.8em;
+            margin-top: 0;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #5a5f66;
+            display: flex;
+            align-items: center;
+        }
+
+        .proyecto-card h2 i {
+            margin-right: 12px;
+            color: #fdd835;
+        }
+
+        .proyecto-card p {
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+        
+        .proyecto-card strong {
+            color: #66bb6a; /* Resaltado en verde */
+        }
+        
+        /* Estilo para la sub-sección de Características y Ejemplos */
+        .card-details {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px dashed #5a5f66;
+            display: flex;
+            gap: 20px;
+        }
+
+        .card-details div {
+            flex: 1;
+        }
+
+        .card-details h3 {
+            color: #ffffff;
+            font-size: 1.2em;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        
+        .card-details ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .card-details ul li {
+            padding: 4px 0;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .card-details ul li::before {
+            content: "\f058"; /* Icono de check */
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            color: #90caf9; /* Azul para el check */
+            position: absolute;
+            left: 0;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<div class="tipos-proyecto-content-wrapper">
+
+    <h1>Tipos de Proyecto de Software</h1>
+
+    <div class="proyecto-card-container">
+
+        <div class="proyecto-card">
+            <h2><i class="fas fa-laptop-code"></i> Desarrollo de Aplicaciones/Sistemas</h2>
+            <p>Se centran en crear **soluciones informáticas nuevas y completas** para satisfacer necesidades específicas de la organización o del mercado.</p>
+            
+            <div class="card-details">
+                <div>
+                    <h3><i class="fas fa-cogs"></i> Características</h3>
+                    <ul>
+                        <li>Implica el ciclo de vida completo del desarrollo (SDLC).</li>
+                        <li>Alto riesgo y complejidad debido a la novedad.</li>
+                        <li>Requiere fuerte gestión de requisitos y pruebas exhaustivas.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3><i class="fas fa-lightbulb"></i> Ejemplos</h3>
+                    <ul>
+                        <li>Creación de un nuevo **ERP** (Enterprise Resource Planning).</li>
+                        <li>Desarrollo de una **aplicación móvil** de banca.</li>
+                        <li>Sistema de gestión de inventarios a medida.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="proyecto-card">
+            <h2><i class="fas fa-cloud-upload-alt"></i> Implementación y Configuración</h2>
+            <p>Se enfocan en la **instalación, configuración y adaptación** de soluciones de software comerciales (COTS) o de terceros en el entorno de la empresa.</p>
+            
+            <div class="card-details">
+                <div>
+                    <h3><i class="fas fa-cogs"></i> Características</h3>
+                    <ul>
+                        <li>El éxito depende de la configuración y la gestión del cambio.</li>
+                        <li>Bajo desarrollo de código nuevo; alto esfuerzo en integración.</li>
+                        <li>Necesidad de migración de datos desde sistemas antiguos.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3><i class="fas fa-lightbulb"></i> Ejemplos</h3>
+                    <ul>
+                        <li>Migración a una plataforma **Salesforce o SAP**.</li>
+                        <li>Instalación y personalización de un nuevo sistema CRM.</li>
+                        <li>Implementación de un sistema de Business Intelligence.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="proyecto-card">
+            <h2><i class="fas fa-server"></i> Infraestructura y Modernización</h2>
+            <p>Buscan **mejorar la base tecnológica** sobre la cual operan las aplicaciones, aumentando la eficiencia, seguridad y capacidad de la TI.</p>
+            
+            <div class="card-details">
+                <div>
+                    <h3><i class="fas fa-cogs"></i> Características</h3>
+                    <ul>
+                        <li>Se enfocan en hardware, redes, sistemas operativos y *cloud*.</li>
+                        <li>Requiere una planificación cuidadosa para minimizar el *downtime*.</li>
+                        <li>El éxito se mide en rendimiento y costos operativos reducidos.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3><i class="fas fa-lightbulb"></i> Ejemplos</h3>
+                    <ul>
+                        <li>Migración completa de **servidores a la Nube (AWS/Azure)**.</li>
+                        <li>Actualización mayor del centro de datos o red corporativa.</li>
+                        <li>Implementación de un nuevo firewall o sistema de monitoreo.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

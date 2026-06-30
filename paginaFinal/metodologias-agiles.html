@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metodologías Ágiles</title>
+    
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> 
+    
+    <style>
+        /* Estilos específicos para el contenido de Metodologías Ágiles */
+        .agile-content-wrapper {
+            font-family: Arial, sans-serif;
+            background-color: #3f4247; /* Fondo del área de contenido */
+            color: #e0e0e0; /* Color de texto claro */
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            max-width: 1000px; /* Un poco más ancho para las tarjetas */
+            margin: 20px auto;
+        }
+
+        .agile-content-wrapper h1 {
+            color: #ffffff;
+            font-size: 2.5em;
+            text-align: center;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #66bb6a; /* Línea verde de contraste para el título */
+        }
+
+        .agile-section {
+            background-color: #3f4247;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            border-left: 5px solid #66bb6a; /* Barra lateral verde para destacar la sección */
+        }
+
+        .agile-section h2 {
+            color: #ffffff;
+            font-size: 1.6em;
+            margin-top: 0;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .agile-section h2 .fas, .agile-section h2 .far {
+            color: #90caf9; /* Azul claro para iconos de sección */
+            margin-right: 10px;
+        }
+
+        .agile-section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .agile-section ul li {
+            padding: 8px 0;
+            border-bottom: 1px dashed #5a5f66;
+            font-size: 1.05em;
+        }
+        
+        .agile-section ul li:last-child {
+            border-bottom: none;
+        }
+
+        /* --- Estilo de Tarjetas para Metodologías --- */
+        .metodologias-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Diseños responsivos */
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .metodologia-card {
+            background-color: #4a4d52; /* Fondo de la tarjeta */
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .metodologia-card h3 {
+            color: #66bb6a; /* Nombre de la metodología en verde */
+            font-size: 1.5em;
+            margin-top: 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #5a5f66;
+            margin-bottom: 15px;
+        }
+
+        .metodologia-card ul {
+            list-style-type: none; /* Eliminar viñetas */
+            padding-left: 0;
+        }
+        
+        .metodologia-card ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 8px;
+        }
+        
+        .metodologia-card ul li::before {
+            content: "\f00c"; /* Icono de check (simple) */
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            color: #fdd835; /* Amarillo para las viñetas */
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 0.9em;
+        }
+        
+        .metodologia-card strong {
+            color: #ffffff;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="metodologias-agiles-html">
+
+    <h1>Metodologías Ágiles en la Industria</h1>
+
+    <div class="agile-section">
+        <h2><i class="fas fa-chart-line"></i> Adopción y Resultados</h2>
+        <ul>
+            <li>93% de las empresas que aplicaron metodologías ágiles antes de la pandemia reportaron mejoras en **productividad, calidad y satisfacción del cliente**.</li>
+            <li>Se usan también fuera del software en áreas como: marketing, educación, diseño y gestión empresarial.</li>
+        </ul>
+    </div>
+
+    <div class="agile-section">
+        <h2><i class="fas fa-list-ol"></i> Metodologías más usadas (2023)</h2>
+        <ul>
+            <li>**Scrum (87%):** La más popular.</li>
+            <li>**Kanban (56%):** Visualización de flujo de trabajo.</li>
+            <li>**Scrumban (27%):** Combina Scrum y Kanban.</li>
+            <li>**Scrum + XP (13%):** Mayor calidad en software.</li>
+        </ul>
+    </div>
+    
+    <div class="metodologias-grid">
+        
+        <div class="metodologia-card">
+            <h3><i class="fas fa-running"></i> Scrum</h3>
+            <ul>
+                <li>Ciclos cortos llamados **sprints**.</li>
+                <li>Equipos autoorganizados con roles claros (Scrum Master, Product Owner, Equipo de desarrollo).</li>
+                <li>Fomenta **reflexión y mejora continua**.</li>
+                <li>**Ideal:** proyectos dinámicos y con cambios frecuentes.</li>
+            </ul>
+        </div>
+        
+        <div class="metodologia-card">
+            <h3><i class="fas fa-columns"></i> Kanban</h3>
+            <ul>
+                <li>Uso de **tableros visuales**.</li>
+                <li>Enfoque en **mejora continua** y evitar sobrecargas.</li>
+                <li>Permite identificar **cuellos de botella**.</li>
+                <li>**Ideal:** soporte técnico y mantenimiento.</li>
+            </ul>
+        </div>
+        
+        <div class="metodologia-card">
+            <h3><i class="fas fa-code"></i> Extreme Programming (XP)</h3>
+            <ul>
+                <li>Mejora la **calidad del software**.</li>
+                <li>**Valores:** simplicidad, comunicación, retroalimentación, coraje y respeto.</li>
+                <li>**Prácticas:** *pair programming* y *test-driven development*.</li>
+                <li>**Ideal:** proyectos donde la calidad del código es crítica.</li>
+            </ul>
+        </div>
+
+        <div class="metodologia-card">
+            <h3><i class="fas fa-handshake"></i> Scrumban</h3>
+            <ul>
+                <li>Fusión de Scrum y Kanban.</li>
+                <li>No hay jerarquías, todos participan por igual.</li>
+                <li>Flexible y adaptable a **proyectos de largo plazo**.</li>
+                <li>**Ideal:** equipos que quieren estructura ligera y flexibilidad.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="agile-section" style="margin-top: 30px;">
+        <h2><i class="far fa-bullseye-arrow"></i> Objetivos de las metodologías ágiles</h2>
+        <ul>
+            <li>Acelerar las entregas y llegar antes al mercado.</li>
+            <li>Mejorar la capacidad de **pronóstico y planificación**.</li>
+            <li>**Reducir riesgos y fallos** en los proyectos.</li>
+            <li>Fomentar la **colaboración** entre equipos y clientes.</li>
+        </ul>
+    </div>
+    
+    <div class="agile-section" style="border-left: 5px solid #ff7043;"> <h2><i class="fas fa-exclamation-triangle" style="color: #ff7043;"></i> Retos al implementar metodologías ágiles</h2>
+        <ul>
+            <li>**Escasa participación del liderazgo**.</li>
+            <li>Falta de experiencia y capacitación.</li>
+            <li>**Resistencia cultural** al cambio.</li>
+            <li>Poco apoyo organizacional.</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metodologías de Software</title>
+    
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> 
+    
+    <style>
+        /* Estilos específicos para Metodologías de Software */
+        .metodologias-software-wrapper {
+            font-family: Arial, sans-serif;
+            background-color: #3f4247; 
+            color: #e0e0e0; 
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            max-width: 900px;
+            margin: 20px auto; /* Centrado automático */
+        }
+
+        .metodologias-software-wrapper h1 {
+            color: #ffffff;
+            font-size: 2.2em;
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #66bb6a; /* Línea verde */
+        }
+        
+        /* Contenedor para las fases */
+        .sdlc-phases-container {
+            display: flex;
+            flex-direction: column; /* Fases una debajo de la otra */
+            gap: 25px; /* Espacio entre fases */
+        }
+
+        /* Estilo para cada caja de fase */
+        .phase-box {
+            background-color: #4a4d52;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 6px solid #66bb6a; /* Indicador lateral verde */
+        }
+        
+        .phase-box h2 {
+            color: #ffffff;
+            font-size: 1.8em;
+            margin-top: 0;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed #5a5f66;
+            display: flex;
+            align-items: center;
+        }
+        
+        .phase-box h2 i {
+            color: #fdd835; /* Iconos en amarillo */
+            margin-right: 12px;
+            width: 30px; /* Ancho fijo para alineación */
+            text-align: center;
+        }
+        
+        .phase-box p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .phase-box ul {
+            list-style: none;
+            padding-left: 10px;
+        }
+        
+        .phase-box ul li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 8px;
+            font-size: 1.05em;
+        }
+        
+        .phase-box ul li::before {
+            content: "\f138"; /* Icono de flecha derecha */
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            color: #fdd835; /* Amarillo */
+            position: absolute;
+            left: 0;
+            top: 4px;
+        }
+        
+        .phase-box strong {
+            color: #ffffff;
+        }
+        
+        /* Estilo para documentos clave */
+        .document-highlight {
+            background-color: #383a3e;
+            padding: 10px 15px;
+            border-radius: 4px;
+            display: inline-block;
+            margin-top: 10px;
+            font-weight: bold;
+            border: 1px solid #5a5f66;
+        }
+        
+    </style>
+</head>
+<body>
+
+<div class="metodologias-software-wrapper">
+
+    <h1><i class="fas fa-code-branch"></i> Metodologías para el Desarrollo de Software (Fases SDLC)</h1>
+    
+    <p style="text-align: center; font-size: 1.1em; margin-bottom: 30px;">
+        El Ciclo de Vida del Desarrollo de Software (SDLC) describe las fases principales involucradas en la creación de software. A continuación se detallan algunas fases clave, basadas en un enfoque más tradicional o secuencial.
+    </p>
+
+    <div class="sdlc-phases-container">
+
+        <div class="phase-box">
+            <h2><i class="fas fa-clipboard-question"></i> Fase de Requisitos y Análisis</h2>
+            <p>El objetivo es explorar la situación actual, entender las necesidades y limitaciones, y definir claramente **qué problema(s)** debe resolver el nuevo software.</p>
+            <ul>
+                <li>Se investigan las necesidades de las partes interesadas (stakeholders).</li>
+                <li>Se determina el contexto y dónde operará el software.</li>
+                <li>Se exploran requisitos precisos: funciones deseadas y experiencia de usuario (UX).</li>
+                <li>Se evalúan opciones arquitectónicas iniciales.</li>
+                <li>Análisis de viabilidad: ¿Es posible desarrollarlo con el presupuesto? ¿Existen riesgos?</li>
+                <li>Se definen planes preliminares de prueba y entrega.</li>
+            </ul>
+            <p>Al final de esta fase, comúnmente se crea un documento clave:</p>
+            <span class="document-highlight"><i class="fas fa-file-alt"></i> Especificación de Requisitos de Software (SRS)</span>
+        </div>
+
+        <div class="phase-box">
+            <h2><i class="fas fa-pencil-ruler"></i> Fase de Diseño</h2>
+            <p>Tomando el documento SRS como entrada, los arquitectos y desarrolladores diseñan la estructura y componentes del software.</p>
+            <ul>
+                <li>Se crea el **Diseño de Alto Nivel (HLD):** Ofrece una visión general ("10,000 pies") de la arquitectura, componentes principales y sus relaciones.</li>
+                <li>Se crea el **Diseño de Bajo Nivel (LLD):** Describe con mucho mayor detalle la arquitectura de componentes individuales, protocolos de comunicación, clases requeridas y otros aspectos específicos.</li>
+            </ul>
+             <p>Documentos clave generados:</p>
+            <span class="document-highlight" style="margin-right: 10px;"><i class="fas fa-sitemap"></i> HLD</span>
+            <span class="document-highlight"><i class="fas fa-code"></i> LLD</span>
+        </div>
+        
+        <div class="phase-box">
+            <h2><i class="fas fa-laptop-code"></i> Fase de Implementación</h2>
+            <p>Esta es la fase donde los desarrolladores escriben el código fuente del software, basándose en los documentos de diseño (HLD y LLD).</p>
+            <ul>
+                <li>Se traducen los diseños en código funcional utilizando lenguajes de programación adecuados.</li>
+                <li>Se crean los módulos o componentes individuales del sistema.</li>
+                <li>Se realizan pruebas unitarias para verificar que cada componente funciona correctamente de forma aislada.</li>
+                <li>Se sigue la arquitectura definida en la fase de diseño.</li>
+            </ul>
+             <p><em>(Nota: Las imágenes proporcionadas no detallan esta fase, pero es un paso crucial entre Diseño y Pruebas).</em></p>
+        </div>
+
+        <div class="phase-box">
+            <h2><i class="fas fa-vial"></i> Fase de Pruebas</h2>
+            <p>Se toma el código de la fase de implementación y se instala en un entorno de prueba para verificar que cumple con los requisitos del SRS y funciona correctamente.</p>
+            <ul>
+                <li>Se sigue un **Plan de Prueba** que detalla cada prueba a realizar.</li>
+                <li>Se realizan **Pruebas Funcionales** para cubrir todas las características especificadas.</li>
+                <li>Se ejecutan **Pruebas de Integración** para asegurar que los módulos funcionan juntos.</li>
+                <li>Se realizan **Pruebas de Rendimiento** para evaluar la velocidad y estabilidad bajo carga.</li>
+                <li>Se llevan a cabo **Pruebas de Seguridad** para identificar vulnerabilidades.</li>
+            </ul>
+            <p>Documento clave utilizado:</p>
+            <span class="document-highlight"><i class="fas fa-tasks"></i> Plan de Prueba</span>
+        </div>
+        
+        <div class="phase-box">
+            <h2><i class="fas fa-wrench"></i> Fase de Mantenimiento</h2>
+            <p>Una vez que el software es implementado y entregado al cliente o puesto en producción, comienza la fase de mantenimiento.</p>
+            <ul>
+                <li>Corrección de errores (bugs) descubiertos después del lanzamiento.</li>
+                <li>Actualizaciones para adaptarse a nuevos entornos operativos o hardware.</li>
+                <li>Mejoras funcionales o adición de nuevas características basadas en el feedback del usuario.</li>
+                <li>Optimización del rendimiento a lo largo del tiempo.</li>
+            </ul>
+            <p><em>(Nota: Las imágenes proporcionadas mencionan esta fase pero no la detallan).</em></p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

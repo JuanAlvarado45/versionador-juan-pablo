@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard UTTEC</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* Variables y Configuración de Tema */
+        :root {
+            --color-primario: #0d6efd;
+            --color-primario-claro: #e6f0ff;
+            --color-fondo-app: #f8f9fa;
+            --color-fondo-sidebar: #ffffff;
+            --color-fondo-header: #ffffff;
+            --color-fondo-hover: #f8f9fa;
+            --color-texto-principal: #212529;
+            --color-texto-secundario: #495057;
+            --color-texto-submenu: #5a636b;
+            --color-icono: #adb5bd;
+            --color-borde: #e9ecef;
+            --sombra: 0 4px 12px rgba(0, 0, 0, 0.05);
+            --transicion-color: all 0.2s ease-in-out; 
+            --transicion-movimiento: 0.3s ease-out; /* Velocidad de la transición */
+        }
+
+        body.dark-mode {
+            --color-primario: #007bff;
+            --color-primario-claro: #2a3a5a;
+            --color-fondo-app: #1e2024;
+            --color-fondo-sidebar: #2c3e50;
+            --color-fondo-header: #2c3e50;
+            --color-fondo-hover: #34495e;
+            --color-texto-principal: #e0e0e0;
+            --color-texto-secundario: #ecf0f1;
+            --color-texto-submenu: #bdc3c7;
+            --color-icono: #7f8c8d;
+            --color-borde: #34495e;
+            --sombra: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Estructura Base */
+        body, html {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            background-color: var(--color-fondo-app);
+            color: var(--color-texto-principal);
+            transition: var(--transicion-color);
+        }
+        
+        .app-container {
+            display: flex;
+            height: 100vh;
+            overflow: hidden;
+            transition: margin-left var(--transicion-movimiento);
+        }
+
+        /* Sidebar (Menú Lateral) */
+        .sidebar-menu {
+            width: 280px;
+            flex-shrink: 0;
+            height: 100vh;
+            overflow-y: auto;
+            background-color: var(--color-fondo-sidebar);
+            color: var(--color-texto-secundario);
+            border-right: 1px solid var(--color-borde);
+            box-shadow: var(--sombra);
+            transition: background-color var(--transicion-color), color var(--transicion-color), 
+                        margin-left var(--transicion-movimiento); 
+        }
+        
+        /* Contenido Principal */
+        .main-content {
+            flex-grow: 1;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+            transition: margin-left var(--transicion-movimiento);
+        }
+
+        /* === ESTILOS PARA OCULTAR EL MENÚ (Transición) === */
+        .app-container.sidebar-hidden .sidebar-menu {
+            margin-left: -280px; 
+            box-shadow: none; 
+        }
+
+        .app-container.sidebar-hidden .main-content {
+            margin-left: 0;
+            width: 100%;
+        }
+        /* ================================================= */
+
+        .sidebar-header {
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 1.5em;
+            font-weight: 600;
+            color: var(--color-texto-secundario);
+            border-bottom: 1px solid var(--color-borde);
+            transition: var(--transicion-color);
+        }
+        
+        .sidebar-header img {
+            height: 30px;
+        }
+
+        .sidebar-menu ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .menu-heading {
+            padding: 15px 20px 5px 20px;
+            font-size: 0.75em;
+            font-weight: bold;
+            color: var(--color-icono);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .sidebar-menu .menu-item a {
+            display: flex;
+            align-items: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-weight: 500;
+            border-left: 4px solid transparent;
+            color: var(--color-texto-secundario);
+            transition: var(--transicion-color);
+        }
+
+        .sidebar-menu .menu-item a:hover {
+            background-color: var(--color-fondo-hover);
+            color: var(--color-primario);
+        }
+
+        .sidebar-menu .menu-item.active > a {
+            background-color: var(--color-primario);
+            color: #ffffff;
+            font-weight: 600;
+            border-left-color: var(--color-primario);
+        }
+        
+        .sidebar-menu .icon {
+            margin-right: 15px;
+            font-size: 1.1em;
+            width: 20px;
+            text-align: center;
+            color: var(--color-icono);
+            transition: var(--transicion-color);
+        }
+        
+        .sidebar-menu .menu-item a:hover .icon {
+            color: var(--color-primario);
+        }
+        
+        .sidebar-menu .menu-item.active > a .icon {
+            color: #ffffff;
+        }
+        
+        .sidebar-menu .submenu {
+            max-height: 0; 
+            overflow: hidden; 
+            padding-left: 24px;
+            transition: max-height var(--transicion-movimiento);
+        }
+
+        .sidebar-menu .submenu .menu-item a {
+            padding-left: 40px; 
+            font-weight: 400;
+            color: var(--color-texto-submenu);
+            border-left: none;
+        }
+        
+        .sidebar-menu .submenu .menu-item a:hover {
+            background-color: var(--color-fondo-hover);
+        }
+        
+        .sidebar-menu .arrow {
+            font-size: 0.8em;
+            margin-left: auto;
+            transition: transform var(--transicion-movimiento);
+        }
+
+        .sidebar-menu .menu-item.open > .submenu {
+            max-height: 500px;
+        }
+        
+        .sidebar-menu .menu-item.open > .submenu-trigger > .arrow {
+            transform: rotate(90deg);
+        }
+
+        .sidebar-menu .menu-item.active > .submenu-trigger > .arrow {
+            color: #ffffff;
+        }
+        
+        .main-header {
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            flex-shrink: 0;
+            z-index: 10;
+            background-color: var(--color-fondo-header);
+            border-bottom: 1px solid var(--color-borde);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+            transition: var(--transicion-color);
+        }
+        .main-header h2 { margin: 0; transition: var(--transicion-color); }
+        #menu-toggle-btn {
+            font-size: 1.5em; background: none; border: none; cursor: pointer;
+            margin-right: 15px; color: var(--color-texto-secundario);
+            transition: var(--transicion-color);
+        }
+        #dark-mode-toggle {
+            background: none; border: none; cursor: pointer; font-size: 1.2em;
+            margin-left: auto; color: var(--color-texto-secundario);
+            transition: var(--transicion-color);
+        }
+        #dark-mode-toggle:hover { color: var(--color-primario); }
+        .fa-sun { display: none; }
+        body.dark-mode .fa-sun { display: inline-block; }
+        body.dark-mode .fa-moon { display: none; }
+        .page-content { 
+            padding: 24px; 
+            flex-grow: 1; 
+            background-color: var(--color-fondo-app);
+            color: var(--color-texto-principal);
+            transition: var(--transicion-color);
+        }
+
+        /* Estilos para el contenido cargado dinámicamente */
+        .page-content h1, .page-content h2, .page-content h3 {
+            color: var(--color-texto-principal);
+            margin-bottom: 15px;
+        }
+        .page-content p {
+            margin-bottom: 10px;
+            line-height: 1.8;
+            color: var(--color-texto-secundario);
+        }
+        .page-content ul {
+            list-style-type: disc;
+            margin-left: 20px;
+            padding-left: 0;
+            color: var(--color-texto-secundario);
+        }
+        .page-content li {
+            margin-bottom: 5px;
+        }
+        .page-content .content-wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--color-fondo-app);
+            padding: 20px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body class="dark-mode">
+
+    <div class="app-container">
+
+        <nav class="sidebar-menu">
+            <div class="sidebar-header">
+                <span>UTTEC</span>
+            </div>
+            <ul>
+                <li class="menu-heading">
+                    MODULOS
+                </li>
+
+                <li class="menu-item active"> <a href="#" class="content-link" data-content-url="default-home.html">
+                        <i class="icon fas fa-home"></i>
+                        <span class="text">Inicio</span>
+                    </a>
+                </li>
+                
+                <li class="menu-item has-submenu">
+                    <a href="#" class="submenu-trigger">
+                        <i class="icon fas fa-clipboard-list"></i>
+                        <span class="text">Primer parcial</span>
+                        <i class="arrow fas fa-chevron-right"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li class="menu-item">
+                            <a href="#" class="content-link" data-content-url="centro-de-datos.html">
+                                <i class="icon fas fa-database"></i>
+                                <span class="text">Centro de Datos</span>
+                            </a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#" class="content-link" data-content-url="normas-ti.html">
+                                <i class="icon fas fa-shield-halved"></i>
+                                <span class="text">Normas y Estandares de TI</span>
+                            </a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#" class="content-link" data-content-url="metodologias-agiles.html">
+                                <i class="icon fas fa-list-check"></i>
+                                <span class="text">Metodologías Ágiles</span>
+                            </a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#" class="content-link" data-content-url="certificaciones-it.html">
+                                <i class="icon fas fa-certificate"></i>
+                                <span class="text">Las certificaiones IT</span>
+                            </a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#" class="content-link" data-content-url="tipos-proyecto.html">
+                                <i class="icon fas fa-diagram-project"></i>
+                                <span class="text">Tipos de Proyecto</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                
+                <li class="menu-item has-submenu">
+                    <a href="#" class="submenu-trigger">
+                        <i class="icon fas fa-tasks"></i> <span class="text">Segundo parcial</span>
+                        <i class="arrow fas fa-chevron-right"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li class="menu-item">
+                            <a href="#" class="content-link" data-content-url="guia-pmbock.html">
+                                <i class="icon fas fa-book"></i>
+                                <span class="text">Guía PMBOK y Metodología CANVAS</span>
+                            </a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#" class="content-link" data-content-url="arquitecto-de-nube.html">
+                                <i class="icon fas fa-cloud"></i>
+                                <span class="text">Arquitecto de Nube</span>
+                            </a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#" class="content-link" data-content-url="metodologia-investigacion.html">
+                                <i class="icon fas fa-search"></i>
+                                <span class="text">Metodología de Investigación</span>
+                            </a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#" class="content-link" data-content-url="metodologias-software.html">
+                                <i class="icon fas fa-code-branch"></i>
+                                <span class="text">Metodologías de Software</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="menu-item has-submenu">
+                    <a href="#" class="submenu-trigger">
+                        <i class="icon fas fa-project-diagram"></i> <span class="text">Tercer parcial</span>
+                        <i class="arrow fas fa-chevron-right"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li class="menu-item">
+                            <a href="#" class="content-link" data-content-url="analista-datos.html">
+                                <i class="icon fas fa-chart-line"></i>
+                                <span class="text">Analista de Datos</span>
+                            </a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#" class="content-link" data-content-url="cientifico-datos.html">
+                                <i class="icon fas fa-atom"></i>
+                                <span class="text">Científico de Datos</span>
+                            </a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#" class="content-link" data-content-url="modelo-negocios.html">
+                                <i class="icon fas fa-briefcase"></i>
+                                <span class="text">Modelo de negocios </span>
+                            </a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#" class="content-link" data-content-url="requerimientos-software.html">
+                                <i class="icon fas fa-clipboard-list"></i>
+                                <span class="text">Técnicas para analizar requerimientos de software</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header class="main-header">
+                <button id="menu-toggle-btn">&#9776;</button>
+                <h2 id="main-title">Panel de Módulos</h2> <button id="dark-mode-toggle">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+            </header>
+            <div class="page-content">
+                <div class="content-wrapper">
+                    <h1>Bienvenido al Panel de Módulos UTTEC</h1>
+                    <p>Selecciona un tema del menú lateral para ver su contenido.</p>
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+
+            // --- 1. CÓDIGO PARA OCULTAR/MOSTRAR EL SIDEBAR ---
+            const toggleBtn = document.getElementById("menu-toggle-btn");
+            const appContainer = document.querySelector(".app-container");
+            toggleBtn.addEventListener("click", function() {
+                appContainer.classList.toggle("sidebar-hidden");
+            });
+
+            // --- 2. CÓDIGO PARA EL ACORDEÓN (SUBMENÚS) ---
+            const submenuTriggers = document.querySelectorAll(".submenu-trigger");
+            submenuTriggers.forEach(trigger => {
+                trigger.addEventListener("click", function(event) {
+                    event.preventDefault(); 
+                    const parentItem = this.parentElement; 
+                    parentItem.classList.toggle("open"); 
+                });
+            });
+
+            // --- 3. CÓDIGO PARA EL MODO OSCURO ---
+            const darkModeToggle = document.getElementById("dark-mode-toggle");
+            const body = document.body;
+
+            function aplicarTema(tema) {
+                if (tema === 'dark') {
+                    body.classList.add("dark-mode");
+                } else {
+                    body.classList.remove("dark-mode");
+                }
+            }
+            
+            const temaGuardado = localStorage.getItem('theme');
+            if (temaGuardado) {
+                aplicarTema(temaGuardado);
+            } else if (body.classList.contains("dark-mode")) {
+                aplicarTema('dark');
+            } else {
+                aplicarTema('light'); // Corregido (decía aplicAR)
+            }
+
+            darkModeToggle.addEventListener("click", function() {
+                let nuevoTema;
+                if (body.classList.contains("dark-mode")) {
+                    nuevoTema = 'light';
+                } else {
+                    nuevoTema = 'dark';
+                }
+                aplicarTema(nuevoTema);
+                localStorage.setItem('theme', nuevoTema);
+            });
+
+            // --- 4. CÓDIGO PARA CARGAR CONTENIDO DINÁMICAMENTE ---
+            const pageContent = document.querySelector(".page-content");
+            const mainTitle = document.getElementById("main-title");
+            const contentLinks = document.querySelectorAll(".content-link");
+            const allMenuItems = document.querySelectorAll(".sidebar-menu .menu-item");
+
+            // Función para cargar contenido
+            async function loadContent(url, linkElement) {
+                try {
+                    const response = await fetch(url);
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! status: ${response.status}`);
+                    }
+                    const contentHtml = await response.text();
+                    pageContent.innerHTML = contentHtml;
+
+                    // Actualizar el título principal basado en el enlace clickeado
+                    if (linkElement) {
+                        const textSpan = linkElement.querySelector('.text');
+                        if (textSpan) {
+                            mainTitle.textContent = textSpan.textContent;
+                        }
+                    } else {
+                        mainTitle.textContent = "Panel de Módulos"; // Título por defecto
+                    }
+                    
+                    // Manejo de la clase 'active'
+                    allMenuItems.forEach(item => item.classList.remove('active')); // Quita 'active' de todos
+                    
+                    let currentParent = linkElement.closest('.menu-item');
+                    while(currentParent) {
+                        currentParent.classList.add('active'); // Agrega 'active' al elemento actual y a sus padres
+                        currentParent = currentParent.parentElement.closest('.menu-item');
+                    }
+                    
+                    // Asegura que los submenús padres del elemento activo estén abiertos
+                    let parentSubmenu = linkElement.closest('.submenu');
+                    while (parentSubmenu) {
+                        const parentMenuItem = parentSubmenu.closest('.menu-item');
+                        if (parentMenuItem && !parentMenuItem.classList.contains('open')) {
+                            parentMenuItem.classList.add('open');
+                        }
+                        parentSubmenu = parentMenuItem ? parentMenuItem.parentElement.closest('.submenu') : null;
+                    }
+
+
+                } catch (error) {
+                    console.error("Error al cargar el contenido:", error);
+                    pageContent.innerHTML = `
+                        <div class="content-wrapper">
+                            <h1>Error al cargar</h1>
+                            <p>No se pudo cargar el contenido de la página solicitada. Intenta de nuevo.</p>
+                            <p>Detalles: ${error.message}</p>
+                        </div>
+                    `;
+                    mainTitle.textContent = "Error";
+                }
+            }
+
+            // Manejar clics en los enlaces de contenido
+            contentLinks.forEach(link => {
+                link.addEventListener("click", function(event) {
+                    event.preventDefault(); // Evita la navegación normal de la página
+                    const contentUrl = this.dataset.contentUrl; // Obtiene la URL del atributo data-content-url
+                    if (contentUrl) {
+                        loadContent(contentUrl, this);
+                    }
+                });
+            });
+
+            // Cargar el contenido de "Inicio" o un contenido por defecto al inicio
+            const defaultHomeLink = document.querySelector('.menu-item.active .content-link');
+            if (defaultHomeLink) {
+                loadContent(defaultHomeLink.dataset.contentUrl || 'default-home.html', defaultHomeLink);
+            } else {
+                 // Si no hay un "Inicio" activo, carga un contenido por defecto inicial
+                 pageContent.innerHTML = `
+                     <div class="content-wrapper">
+                         <h1>Bienvenido al Panel de Módulos UTTEC</h1>
+                         <p>Selecciona un tema del menú lateral para ver su contenido.</p>
+                     </div>
+                 `;
+            }
+        });
+    </script>
+
+</body>
+</html>

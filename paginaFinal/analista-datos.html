@@ -1,0 +1,196 @@
+<div class="content-wrapper data-analysis-page">
+    
+    <div class="page-header-compact">
+        <div class="header-icon">
+            <i class="fas fa-chart-line"></i>
+        </div>
+        <div class="header-text">
+            <h1>Análisis de Datos</h1>
+            <p>Transformando información en estrategia.</p>
+        </div>
+    </div>
+
+    <div class="hero-grid">
+        <div class="info-card hero-card">
+            <div class="card-header-flex">
+                <i class="fas fa-book-open"></i>
+                <h2>¿Qué es?</h2>
+            </div>
+            <div class="card-body-compact">
+                <p>Proceso de aplicar técnicas lógicas para <strong>describir y evaluar</strong> datos con el fin de encontrar patrones.</p>
+            </div>
+        </div>
+        <div class="info-card hero-card highlight-bg">
+            <div class="card-header-flex">
+                <i class="fas fa-rocket"></i>
+                <h2>El Futuro</h2>
+            </div>
+            <div class="card-body-compact">
+                <p>El mercado crece al <strong>10.7% anual</strong>. La competitividad depende hoy de la evidencia, no de la intuición.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-label" style="margin-top: 30px;">Niveles de Análisis</div>
+    
+    <div class="analysis-types-grid-bento">
+        <div class="info-card type-card">
+            <div class="card-header-flex">
+                <i class="fas fa-history"></i>
+                <h3>1. Descriptivo (BI)</h3>
+            </div>
+            <p class="desc"><strong>¿Qué pasó?</strong><br>Uso de reportes históricos y KPIs para entender el rendimiento pasado.</p>
+        </div>
+        <div class="info-card type-card">
+            <div class="card-header-flex">
+                <i class="fas fa-user-md"></i>
+                <h3>2. Diagnóstico</h3>
+            </div>
+            <p class="desc"><strong>¿Por qué pasó?</strong><br>Identificación de causas raíz, anomalías y cuellos de botella.</p>
+        </div>
+        <div class="info-card type-card">
+            <div class="card-header-flex">
+                <i class="fas fa-crystal-ball"></i>
+                <h3>3. Predictivo</h3>
+            </div>
+            <p class="desc"><strong>¿Qué pasará?</strong><br>Proyección de tendencias futuras basada en probabilidades.</p>
+        </div>
+        
+        <div class="info-card type-card wide-bento-item accent-card">
+            <div class="card-header-flex">
+                <i class="fas fa-brain"></i>
+                <h3>4. Prescriptivo y Avanzado (IA)</h3>
+            </div>
+            <div class="bento-content">
+                <p class="desc"><strong>¿Cómo podemos hacer que suceda? (Automatización)</strong></p>
+                <p class="extra-info">Este es el nivel más alto de madurez. Utiliza algoritmos de <strong>Machine Learning</strong> y redes neuronales no solo para predecir, sino para sugerir decisiones automáticas y optimizar resultados en tiempo real, eliminando el error humano.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-content-grid">
+        <div class="left-column">
+            <div class="info-card dense-card">
+                <div class="card-header-flex">
+                    <i class="fas fa-map-signs"></i>
+                    <h2>Hoja de Ruta</h2>
+                </div>
+                <ul class="compact-list">
+                    <li><span>1</span><strong>Auditoría:</strong> Revisar calidad.</li>
+                    <li><span>2</span><strong>Objetivos:</strong> Definir metas.</li>
+                    <li><span>3</span><strong>Herramientas:</strong> Elegir stack.</li>
+                    <li><span>4</span><strong>Gobernanza:</strong> Validar datos.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <div class="info-card dense-card">
+                <div class="card-header-flex">
+                    <i class="fas fa-toolbox"></i>
+                    <h2>Herramientas</h2>
+                </div>
+                <div class="tools-grid-compact">
+                    <div class="tool-item">
+                        <strong>BI & Viz</strong>
+                        <p>Power BI, Tableau</p>
+                    </div>
+                    <div class="tool-item">
+                        <strong>Data Science</strong>
+                        <p>Python, R, SQL</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* ESTILOS CORREGIDOS */
+
+    /* 1. Arreglo del solapamiento del título */
+    .section-label {
+        font-size: 0.9em;
+        text-transform: uppercase;
+        color: #999; /* Color gris claro para el subtítulo */
+        letter-spacing: 1px;
+        margin-bottom: 10px;
+        font-weight: bold;
+        margin-top: 35px; /* AUMENTADO: Separa el texto de las tarjetas de arriba */
+        display: block;
+    }
+
+    /* 2. Grid tipo "Bento" (3 arriba, 1 ancho abajo) */
+    .analysis-types-grid-bento {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* 3 Columnas iguales */
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    /* Esta clase hace que la tarjeta ocupe todo el ancho disponible */
+    .wide-bento-item {
+        grid-column: 1 / -1; /* Abarca desde la columna 1 hasta la final */
+        display: flex;
+        flex-direction: column; /* Para alinear el contenido si es necesario */
+        justify-content: center;
+    }
+
+    /* Estilo extra para la tarjeta ancha */
+    .bento-content {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .extra-info {
+        font-size: 0.9em;
+        color: #ccc; /* Un gris un poco más claro para el texto descriptivo en modo oscuro */
+        margin-top: 5px;
+        line-height: 1.5;
+    }
+
+    /* Modo Oscuro Ajustes (Basado en tu imagen) */
+    .info-card {
+        background-color: #1f2937; /* Fondo oscuro azulado */
+        color: #fff;
+        border: 1px solid #374151;
+    }
+    
+    .highlight-bg {
+        background-color: #1e3a8a; /* Azul más intenso */
+        border-color: #2563eb;
+    }
+
+    .accent-card {
+        border-left: 4px solid #00e676; /* Borde verde a la izquierda para destacar */
+        border-bottom: none; /* Quitamos el borde de abajo anterior */
+        background: linear-gradient(90deg, #1f2937 0%, #111827 100%); /* Degradado sutil */
+    }
+
+    /* Responsive: En móviles todo a 1 columna */
+    @media (max-width: 768px) {
+        .analysis-types-grid-bento {
+            grid-template-columns: 1fr;
+        }
+        .wide-bento-item {
+            grid-column: auto; /* Vuelve a comportamiento normal en móvil */
+        }
+    }
+    
+    /* Resto de estilos base necesarios... */
+    .card-header-flex { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; color: #60a5fa; }
+    .card-header-flex i { font-size: 1.2em; }
+    .card-header-flex h2, .card-header-flex h3 { margin: 0; font-size: 1.1em; color: #fff; }
+    .info-card { border-radius: 8px; padding: 15px; }
+    .hero-grid, .main-content-grid { display: grid; gap: 15px; }
+    .hero-grid { grid-template-columns: 1fr 1fr; margin-bottom: 10px; }
+    .main-content-grid { grid-template-columns: 1.5fr 1fr; }
+    .compact-list, .tools-grid-compact { list-style: none; padding: 0; margin: 0; }
+    .compact-list li { display: flex; gap: 10px; margin-bottom: 5px; color: #d1d5db; }
+    .compact-list span { background: #2563eb; width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.8em; }
+    .tools-grid-compact { display: grid; grid-template-columns: 1fr 1fr; }
+    .page-header-compact { display: flex; gap: 15px; align-items: center; margin-bottom: 20px; padding: 15px; background: #1f2937; border-radius: 8px; border-left: 5px solid #3b82f6; color: white; }
+    .page-header-compact p { color: #9ca3af; margin: 0; }
+    .page-header-compact h1 { margin: 0; }
+</style>

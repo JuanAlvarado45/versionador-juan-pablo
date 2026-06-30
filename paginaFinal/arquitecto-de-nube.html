@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arquitecto de Nube</title>
+    
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> 
+    
+    <style>
+        /* Estilos específicos para el contenido de Arquitecto de Nube */
+        .arquitecto-nube-wrapper {
+            font-family: Arial, sans-serif;
+            background-color: #3f4247; 
+            color: #e0e0e0; 
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            max-width: 900px;
+            margin: 20px auto; /* Centrado automático */
+        }
+
+        .arquitecto-nube-wrapper h1 {
+            color: #ffffff;
+            font-size: 2.2em;
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #90caf9; /* Azul claro para "Nube" */
+        }
+
+        /* Caja de introducción (definición) */
+        .arquitecto-intro {
+            background-color: #4a4d52;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 5px solid #90caf9; /* Azul claro */
+        }
+        
+        .arquitecto-intro h2 {
+            margin-top: 0;
+            color: #90caf9;
+            font-size: 1.6em;
+        }
+        
+        .arquitecto-intro p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+        
+        .arquitecto-intro strong {
+            color: #ffffff;
+        }
+
+        /* Contenedor de secciones genérico */
+        .arquitecto-section {
+            background-color: #4a4d52;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+        
+        .arquitecto-section h2 {
+            color: #ffffff;
+            font-size: 1.8em;
+            margin-top: 0;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #5a5f66;
+            display: flex;
+            align-items: center;
+        }
+        
+        .arquitecto-section h2 i {
+            color: #66bb6a; /* Verde para los iconos de sección */
+            margin-right: 12px;
+        }
+
+        /* Lista de Responsabilidades */
+        .responsabilidades-lista {
+            list-style: none;
+            padding-left: 0;
+            font-size: 1.05em;
+        }
+        
+        .responsabilidades-lista li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 10px;
+        }
+        
+        .responsabilidades-lista li::before {
+            content: "\f058"; /* Icono de check-circle */
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            color: #90caf9; /* Check en azul */
+            position: absolute;
+            left: 0;
+            top: 3px;
+        }
+
+        /* Grid para las 4 Habilidades Clave */
+        .habilidades-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsivo */
+            gap: 20px;
+        }
+        
+        .habilidad-item {
+            background-color: #383a3e;
+            padding: 20px;
+            border-radius: 6px;
+        }
+        
+        .habilidad-item h3 {
+            font-size: 1.3em;
+            color: #fdd835; /* Amarillo para los títulos de habilidad */
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        
+        .habilidad-item p {
+            line-height: 1.6;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="arquitecto-nube-wrapper">
+
+    <h1><i class="fas fa-cloud"></i> Arquitecto de Nube</h1>
+
+    <div class="arquitecto-intro">
+        <h2>¿Qué es un Arquitecto de Nube?</h2>
+        <p>
+            Es un profesional **híbrido** que combina una profunda maestría tecnológica con habilidades de **planeación y liderazgo**. Su rol principal es evaluar las necesidades de una organización y diseñar una arquitectura que especifique cómo la tecnología de nube puede ser utilizada para alcanzar las metas del negocio.
+        </p>
+        <p>
+            Debido a la acelerada adopción de la nube (Cloud) tras la pandemia, este es uno de los roles con mayor demanda y escasez de talento en el sector de TI.
+        </p>
+    </div>
+
+    <div class="arquitecto-section">
+        <h2><i class="fas fa-cogs"></i> Responsabilidades Clave</h2>
+        <ul class="responsabilidades-lista">
+            <li>Diseñar y administrar la arquitectura de nube de la organización.</li>
+            <li>Poseer un conocimiento detallado de los principios estructurales de la nube.</li>
+            <li>Desarrollar estrategias cloud adaptadas al contexto del negocio.</li>
+            <li>Apoyar y liderar los procesos de migración hacia la nube.</li>
+            <li>Optimizar las cargas de trabajo para asegurar rendimiento y costos.</li>
+            <li>Entender y gestionar los riesgos de seguridad asociados a la nube.</li>
+        </ul>
+    </div>
+
+    <div class="arquitecto-section">
+        <h2><i class="fas fa-star"></i> Habilidades Fundamentales</h2>
+        <div class="habilidades-grid">
+            
+            <div class="habilidad-item">
+                <h3>1. Flexibilidad y Deseos de Aprender</h3>
+                <p>Capacidad para adaptarse a escenarios diversos, resolver problemas complejos y tener habilidades analíticas para encontrar soluciones individuales.</p>
+            </div>
+            
+            <div class="habilidad-item">
+                <h3>2. Administración del Tiempo</h3>
+                <p>Es un rol que requiere balancear múltiples tareas como juntas con clientes, desarrollo, entrenamiento, soporte y planeación estratégica.</p>
+            </div>
+            
+            <div class="habilidad-item">
+                <h3>3. Saber Comunicar</h3>
+                <p>Habilidad para mantener un diálogo constante y efectivo con áreas clave como IT, ciberseguridad, finanzas y desarrollo del negocio.</p>
+            </div>
+            
+            <div class="habilidad-item">
+                <h3>4. Dominar la Técnica</h3>
+                <p>Conocimientos avanzados en programación, CICD (integración y despliegue continuos), bases de datos, redes, y automatización.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="arquitecto-section">
+        <h2><i class="fas fa-award"></i> Certificaciones Recomendadas</h2>
+        <ul class="responsabilidades-lista">
+            <li>AWS en Soluciones de Arquitectura (Associate y Professional)</li>
+            <li>Microsoft Azure (Varias certificaciones, ej. Azure Solutions Architect)</li>
+            <li>Google Cloud Platform (ej. Professional Cloud Architect)</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>

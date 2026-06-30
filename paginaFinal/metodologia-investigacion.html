@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metodología de la Investigación</title>
+    
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> 
+    
+    <style>
+        /* Estilos específicos para Metodología de la Investigación */
+        .investigacion-wrapper {
+            font-family: Arial, sans-serif;
+            background-color: #3f4247; 
+            color: #e0e0e0; 
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            max-width: 900px;
+            margin: 20px auto; 
+        }
+
+        .investigacion-wrapper h1 {
+            color: #ffffff;
+            font-size: 2.2em;
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #ff7043; /* Naranja para Investigación */
+        }
+        
+        /* Caja de definición */
+        .intro-box {
+            background-color: #4a4d52;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 5px solid #ff7043; /* Naranja */
+        }
+
+        .intro-box h2 {
+            margin-top: 0;
+            color: #ff7043;
+            font-size: 1.6em;
+        }
+        
+        .intro-box p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+        
+        .intro-box strong {
+            color: #ffffff;
+        }
+
+        /* Contenedor de secciones genérico */
+        .section-box {
+            background-color: #4a4d52;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+        
+        .section-box h2 {
+            color: #ffffff;
+            font-size: 1.8em;
+            margin-top: 0;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #5a5f66;
+            display: flex;
+            align-items: center;
+        }
+        
+        .section-box h2 i {
+            color: #66bb6a; /* Verde */
+            margin-right: 12px;
+        }
+        
+        .section-box p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        /* Grid para los enfoques */
+        .enfoques-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* 3 columnas */
+            gap: 20px;
+        }
+        
+        .enfoque-card {
+            background-color: #383a3e;
+            padding: 20px;
+            border-radius: 6px;
+        }
+        
+        .enfoque-card h3 {
+            font-size: 1.3em;
+            color: #90caf9; /* Azul */
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        
+        .enfoque-card ul {
+            list-style: none;
+            padding-left: 0;
+            margin: 0;
+        }
+        
+        .enfoque-card ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 5px;
+        }
+        
+        .enfoque-card ul li::before {
+            content: "\f111"; /* Círculo pequeño */
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            color: #90caf9;
+            position: absolute;
+            left: 0;
+            font-size: 0.6em;
+            top: 8px;
+        }
+        
+        /* Lista ordenada para los pasos */
+        .section-box ol {
+            padding-left: 25px; /* Espacio para números */
+            font-size: 1.05em;
+        }
+        
+        .section-box ol li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="investigacion-wrapper">
+
+    <h1><i class="fas fa-search"></i> Metodología de la Investigación</h1>
+
+    <div class="intro-box">
+        <h2>¿Qué es la Metodología de la Investigación?</h2>
+        <p>Es el **método sistemático** que un investigador utiliza para diseñar un estudio y garantizar resultados válidos y fiables que respondan a los objetivos de la investigación.</p>
+        <p>Funciona como un **proyecto o plano** del estudio, detallando qué datos recolectar, a quiénes (muestreo), cómo recolectarlos (métodos) y cómo analizarlos.</p>
+        <p>Una buena metodología es crucial para la **credibilidad y fiabilidad** del estudio, permitiendo que otros puedan replicarlo.</p>
+    </div>
+
+    <div class="section-box">
+        <h2><i class="fas fa-project-diagram"></i> Enfoques Principales</h2>
+        <p>La elección del enfoque depende de si la investigación es exploratoria o confirmatoria.</p>
+        <div class="enfoques-grid">
+            
+            <div class="enfoque-card">
+                <h3><i class="fas fa-comments"></i> Cualitativa</h3>
+                <ul>
+                    <li>Se centra en palabras, significados y comprensión profunda.</li>
+                    <li>Ideal para objetivos exploratorios.</li>
+                    <li>Ej: Entrevistas, grupos focales, observación.</li>
+                </ul>
+            </div>
+            
+            <div class="enfoque-card">
+                <h3><i class="fas fa-ruler-combined"></i> Cuantitativa</h3>
+                <ul>
+                    <li>Se centra en números, mediciones y estadísticas.</li>
+                    <li>Ideal para objetivos confirmatorios (medir, probar hipótesis).</li>
+                    <li>Ej: Encuestas, experimentos, análisis estadístico.</li>
+                </ul>
+            </div>
+            
+            <div class="enfoque-card">
+                <h3><i class="fas fa-layer-group"></i> Mixta</h3>
+                <ul>
+                    <li>Combina enfoques cualitativos y cuantitativos.</li>
+                    <li>Busca integrar perspectivas para una visión más completa.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-box">
+        <h2><i class="fas fa-clipboard-list"></i> Métodos Principales de Recolección de Datos</h2>
+        <p>La elección depende de los objetivos, recursos y tipo de enfoque (cualitativo/cuantitativo).</p>
+        <ul>
+            <li><strong>Cualitativos:</strong> Entrevistas (estructuradas, semi, no estructuradas), Grupos de Discusión, Observación, Análisis de Documentos, Estudios de Caso.</li>
+            <li><strong>Cuantitativos:</strong> Encuestas (online, físicas), Cuestionarios, Investigación Correlacional, Experimental.</li>
+        </ul>
+        <p><em>Herramientas como las comunidades online permiten combinar ambos tipos de métodos.</em></p>
+    </div>
+
+    <div class="section-box">
+        <h2><i class="fas fa-list-ol"></i> Pasos Generales para Escribir la Metodología</h2>
+        <ol>
+            <li><strong>Presenta tus métodos:</strong> Indica el enfoque (cuanti, cuali, mixto).</li>
+            <li><strong>Establece la conexión:</strong> Justifica por qué tu metodología es adecuada para los objetivos.</li>
+            <li><strong>Presenta los instrumentos:</strong> Describe las herramientas (encuestas, guías de entrevista, etc.) y cómo se usarán.</li>
+            <li><strong>Comparte tu análisis:</strong> Explica cómo analizarás los datos recolectados.</li>
+            <li><strong>Describe el proceso de muestreo:</strong> Explica cómo y por qué seleccionaste a los participantes.</li>
+            <li><strong>Aborda las limitaciones:</strong> Menciona las posibles limitaciones de tu investigación.</li>
+        </ol>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Normas y Estándares de TI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> 
+    
+    <style>
+        /* Estilos específicos para el contenido de normas y estándares */
+        .normas-estandares-content {
+            font-family: Arial, sans-serif;
+            background-color: #3f4247; /* Fondo del área de contenido, similar al de las cajas de tu plantilla */
+            color: #e0e0e0; /* Color de texto claro */
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            max-width: 900px; /* Ancho máximo para el contenido principal, ajustable si es necesario */
+            margin: 20px auto; /* Centrar el bloque si no está dentro de un contenedor de diseño */
+        }
+
+        /* Puedes ajustar el margin: auto si el layout ya lo posiciona */
+        /* Si tu diseño de página ya tiene un contenedor principal para el contenido, 
+           simplemente aplica la clase 'normas-estandares-content' a ese div 
+           y el 'margin: 20px auto;' podría no ser necesario o necesitar ajuste. */
+
+        .normas-estandares-content h1, 
+        .normas-estandares-content h2, 
+        .normas-estandares-content h3 {
+            color: #ffffff; /* Títulos en blanco puro */
+            margin-bottom: 15px;
+            border-bottom: 1px solid #5a5f66; /* Línea sutil debajo de los títulos */
+            padding-bottom: 10px;
+        }
+
+        .normas-estandares-content h1 {
+            font-size: 2.2em;
+            text-align: center;
+        }
+
+        .normas-estandares-content h2 {
+            font-size: 1.8em;
+            margin-top: 30px;
+        }
+
+        .normas-estandares-content h3 {
+            font-size: 1.5em;
+            margin-top: 25px;
+        }
+
+        .normas-estandares-content p {
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+
+        .normas-estandares-content ul {
+            list-style: none; /* Quitamos los puntos por defecto */
+            padding: 0;
+            margin-bottom: 20px;
+        }
+
+        .normas-estandares-content ul li {
+            background-color: #4a4d52; /* Fondo para cada elemento de la lista, como las cajas */
+            padding: 15px 20px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            display: flex; /* Para el icono de verificación */
+            align-items: center;
+            font-size: 1.1em;
+        }
+
+        .normas-estandares-content ul li strong {
+            color: #90caf9; /* Un color ligeramente diferente para resaltar los nombres de las normas */
+        }
+
+        /* Icono de verificación para los elementos de la lista */
+        .normas-estandares-content ul li::before {
+            content: "\f058"; /* Unicode de check-circle en Font Awesome */
+            font-family: "Font Awesome 6 Free"; /* Asegúrate de que Font Awesome esté cargado */
+            font-weight: 900; /* Para el estilo "solid" */
+            color: #66bb6a; /* Verde para el check */
+            margin-right: 15px;
+            font-size: 1.3em;
+        }
+
+        .normas-estandares-content hr {
+            border: 0;
+            height: 1px;
+            background-color: #5a5f66; /* Color de línea divisoria */
+            margin: 40px 0;
+        }
+
+        /* Estilo para el ícono del título principal */
+        .normas-estandares-content h1 .fas {
+            margin-right: 15px;
+            color: #66bb6a; /* Color verde para el ícono, similar al check */
+        }
+    </style>
+</head>
+<body>
+    <div class="normas-estandares-content">
+        <h1><i class="fas fa-shield-halved"></i> Normas y Estándares de TI en Proyectos de Software</h1>
+        <p>Las normas y estándares en TI son **fundamentales para asegurar la calidad en el desarrollo de software**. Las **normas** establecen reglas y procesos a seguir, mientras que los **estándares** especifican la calidad que deben tener los productos.</p>
+        
+        <hr>
+        
+        <h2>Principales Normas y Estándares</h2>
+        <ul>
+            <li>**ISO 9001:** Norma internacional de gestión de calidad que asegura procesos eficientes y mejora continua.</li>
+            <li>**ISO 20000:** Estándar para la gestión de servicios de TI, enfocado en efectividad y auditorías.</li>
+            <li>**ISO 27000:** Familia de normas para la gestión de la seguridad de la información.</li>
+            <li>**SPICE (ISO/IEC 15504):** Modelo para evaluar y mejorar procesos de software.</li>
+            <li>**CMMI:** Modelo de madurez de procesos con cinco niveles (inicial, repetible, definido, administrado y optimizado).</li>
+            <li>**IEEE:** Asociación que establece estándares técnicos y de documentación en proyectos de software.</li>
+            <li>**PSP (Personal Software Process):** Mejora individual del trabajo de ingenieros, enfocado en productividad y calidad.</li>
+            <li>**TSP (Team Software Process):** Proceso para mejorar el trabajo en equipo y obtener productos de calidad.</li>
+            <li>**Moprosoft:** Norma mexicana para estandarizar procesos de software, enfocada en PyMEs.</li>
+        </ul>
+
+        <hr>
+        
+        <h3>Beneficios:</h3>
+        <ul>
+            <li>Asegurar calidad en productos y servicios.</li>
+            <li>Reducir costos y tiempos en proyectos.</li>
+            <li>Garantizar la satisfacción del cliente.</li>
+            <li>Facilitar auditorías y competitividad internacional.</li>
+        </ul>
+
+        <hr>
+
+        <p>El uso de normas y estándares en proyectos de TI permite desarrollar software eficiente, seguro y de calidad, adaptado a las necesidades de clientes y empresas. Cada modelo ofrece herramientas para mejorar procesos, trabajo individual y en equipo, **impulsando la competitividad** en la industria del software.</p>
+    </div>
+
+    </body>
+</html>

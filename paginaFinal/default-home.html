@@ -1,0 +1,178 @@
+<div class="content-wrapper">
+    <div class="page-title-bar">
+        <h1>Metodología de Proyectos</h1>
+    </div>
+
+    <div class="section-container text-center">
+        <h2>Título del Trabajo</h2>
+        <p class="subtitle">"Proyecto MDP"</p>
+    </div>
+
+    <div class="section-container">
+        <div class="section-header">
+            <i class="fas fa-bullseye section-icon"></i>
+            <h3>Objetivo</h3>
+        </div>
+        <div class="section-content">
+            <p>Recopilar y presentar de manera clara, estructurada y visual los temas más relevantes de la materia Metodología de Proyectos, facilitando la comprensión de conceptos clave.</p>
+        </div>
+    </div>
+
+    <div class="section-container">
+        <div class="section-header">
+            <i class="fas fa-users section-icon"></i>
+            <h3>Equipo de Trabajo</h3>
+        </div>
+        <div class="section-content">
+            <ul>
+                <li>Gutierrez Ramirez Carlos Gabriel</li>
+                <li>Gómez Heredia Leonardo Nataniel</li>
+                <li>Alvarado García Juan Pablo</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-info-block text-center">
+        <p><strong>Profesor:</strong> Omar Téllez Barrientos</p>
+        <p><strong>Materia:</strong> Metodología de Proyectos</p>
+        <p><strong>Fecha:</strong> 24/09/2025</p>
+    </div>
+</div>
+
+<style>
+    /* ------------------------------------------- */
+    /* Estilos ESPECÍFICOS para default-home.html */
+    /* ------------------------------------------- */
+
+    /* Contenedor principal del contenido */
+    .content-wrapper {
+        padding: 0; /* Quitamos el padding aquí para que el page-title-bar ocupe todo el ancho */
+        background-color: transparent; /* Deja que el fondo del page-content lo maneje */
+        box-shadow: none; /* No queremos sombra aquí, las secciones individuales la tendrán */
+        border-radius: 0;
+    }
+
+    /* Estilo para la barra de título superior (tipo header de la imagen) */
+    .page-title-bar {
+        background-color: #34495e; /* Color oscuro similar al de la imagen */
+        color: white;
+        padding: 15px 20px;
+        text-align: center;
+        margin-bottom: 25px; /* Espacio debajo de esta barra */
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        border-radius: 5px; /* Bordes ligeramente redondeados */
+    }
+
+    body.dark-mode .page-title-bar {
+        background-color: #2c3e50; /* Un poco más oscuro para el modo oscuro */
+    }
+
+    .page-title-bar h1 {
+        margin: 0;
+        font-size: 1.8em;
+        font-weight: 500;
+    }
+
+    /* Contenedor general para cada sección (objetivo, equipo, etc.) */
+    .section-container {
+        background-color: var(--color-fondo-sidebar); /* Fondo de tarjeta claro/oscuro */
+        border: 1px solid var(--color-borde);
+        border-radius: 8px;
+        margin-bottom: 20px;
+        box-shadow: var(--sombra);
+        overflow: hidden; /* Para que los bordes redondeados se apliquen bien */
+        transition: var(--transicion-color);
+        max-width: 800px; /* Ancho máximo, similar al content-wrapper original */
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Encabezado de cada sección (Objetivo, Equipo de Trabajo) */
+    .section-header {
+        background-color: var(--color-texto-principal); /* Fondo oscuro para el encabezado */
+        color: white; /* Texto blanco en el encabezado */
+        padding: 12px 20px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border-bottom: 1px solid var(--color-borde);
+        transition: var(--transicion-color);
+    }
+
+    body.dark-mode .section-header {
+        background-color: #3e526a; /* Más oscuro para el modo oscuro */
+    }
+
+    .section-header h3 {
+        margin: 0;
+        font-size: 1.1em;
+        font-weight: 600;
+        color: white; /* Aseguramos texto blanco */
+    }
+
+    .section-icon {
+        color: #ffffff; /* Icono blanco */
+        font-size: 1.2em;
+    }
+
+    /* Contenido de cada sección */
+    .section-content {
+        padding: 20px;
+        color: var(--color-texto-principal);
+        line-height: 1.6;
+    }
+
+    .section-content p {
+        margin-bottom: 0; /* Quitar margen inferior si solo hay un párrafo */
+        color: var(--color-texto-secundario);
+    }
+
+    .section-content ul {
+        list-style: none; /* Quitamos los bullets por defecto */
+        padding-left: 0;
+        margin: 0; /* Quitar margen por defecto de la lista */
+    }
+
+    .section-content li {
+        margin-bottom: 5px;
+        color: var(--color-texto-secundario);
+    }
+
+    /* Estilos para el título del trabajo */
+    .section-container.text-center {
+        text-align: center;
+        padding: 20px; /* Padding para el contenido dentro de esta sección */
+    }
+
+    .section-container.text-center h2 {
+        margin-top: 0;
+        margin-bottom: 5px;
+        font-size: 1.6em;
+        color: var(--color-texto-principal);
+    }
+
+    .section-container.text-center .subtitle {
+        font-style: italic;
+        color: var(--color-texto-secundario);
+        margin-bottom: 0;
+    }
+
+    /* Bloque de información del pie de página */
+    .footer-info-block {
+        text-align: center;
+        margin-top: 30px;
+        padding-top: 15px;
+        border-top: 1px dashed var(--color-borde);
+        font-size: 0.95em;
+        color: var(--color-texto-secundario);
+        transition: var(--transicion-color);
+        max-width: 800px; /* Ancho máximo */
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .footer-info-block p {
+        margin: 5px 0;
+    }
+
+</style>

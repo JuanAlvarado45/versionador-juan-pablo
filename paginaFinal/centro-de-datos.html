@@ -1,0 +1,283 @@
+<div class="content-wrapper">
+    <div class="page-title-bar-secondary">
+        <h1>Centros de Datos en México</h1>
+    </div>
+
+    <div class="cards-grid">
+        <div class="info-card wide-card">
+            <div class="card-header-secondary">
+                <i class="fas fa-info-circle card-icon"></i>
+                <h2>¿Qué es un centro de datos?</h2>
+            </div>
+            <div class="card-content-secondary">
+                <p>Es una instalación especializada que aloja servidores, sistemas de almacenamiento, redes y otros componentes tecnológicos. Su diseño garantiza:</p>
+                <ul>
+                    <li>Alta disponibilidad</li>
+                    <li>Seguridad física y digital</li>
+                    <li>Eficiencia energética</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="info-card wide-card">
+            <div class="card-header-secondary">
+                <i class="fas fa-cogs card-icon"></i>
+                <h2>¿Para qué sirven?</h2>
+            </div>
+            <div class="card-content-secondary">
+                <ul>
+                    <li>Respaldar operaciones críticas</li>
+                    <li>Gestionar información confidencial</li>
+                    <li>Proveer servicios en línea (apps, nube, comercio electrónico)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="info-card wide-card">
+            <div class="card-header-secondary">
+                <i class="fas fa-star card-icon"></i>
+                <h2>Características principales</h2>
+            </div>
+            <div class="card-content-secondary">
+                <ul>
+                    <li><strong>Redundancia energética:</strong> UPS y generadores de respaldo</li>
+                    <li><strong>Seguridad física y digital:</strong> vigilancia y protección contra ciberataques</li>
+                    <li><strong>Eficiencia energética:</strong> sistemas de enfriamiento y energías renovables</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="info-card wide-card">
+            <div class="card-header-secondary">
+                <i class="fas fa-history card-icon"></i>
+                <h2>Historia & Evolución</h2>
+            </div>
+            <div class="card-content-secondary">
+                <p>En México comenzaron como instalaciones básicas para instituciones y empresas locales. Hoy evolucionaron hacia infraestructura definida por software (SDDC), con mayor automatización y escalabilidad.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="cards-grid">
+        <div class="info-card wide-card">
+            <div class="card-header-secondary">
+                <i class="fas fa-bolt card-icon"></i>
+                <h2>Tendencias actuales</h2>
+            </div>
+            <div class="card-content-secondary">
+                <ul>
+                    <li>Automatización e inteligencia artificial</li>
+                    <li>Energías renovables y sostenibilidad</li>
+                    <li>Nearshoring: México como hub tecnológico</li>
+                    <li>Infraestructura para redes 5G</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="info-card wide-card">
+            <div class="card-header-secondary">
+                <i class="fas fa-map-marker-alt card-icon"></i>
+                <h2>Impacto en México</h2>
+            </div>
+            <div class="card-content-secondary">
+                <ul>
+                    <li>Generación de empleo e inversión extranjera</li>
+                    <li>Fortalecimiento de la infraestructura digital</li>
+                    <li>Asociaciones como <a href="#" class="inline-link">MexDC</a> promueven regulación</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="info-card full-width-card">
+        <div class="card-header-secondary">
+            <i class="fas fa-building card-icon"></i>
+            <h2>Empresas clave en México</h2>
+        </div>
+        <div class="card-content-secondary">
+            <ul>
+                <li><strong>Kio Networks:</strong> infraestructura segura y escalable</li>
+                <li><strong>IBM México:</strong> soluciones híbridas y en la nube</li>
+                <li><strong>AWS:</strong> operaciones locales de Amazon Web Services</li>
+                <li><strong>Equinix:</strong> conectividad internacional y sostenibilidad</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* ---------------------------------------------------- */
+    /* Estilos ESPECÍFICOS para centro-de-datos.html        */
+    /* Estos estilos sobreescriben o complementan los del index */
+    /* ---------------------------------------------------- */
+
+    /* El content-wrapper ya tiene padding en el index, no lo modificamos aquí */
+    .content-wrapper {
+        padding: 24px; /* Asegurar el padding por defecto del index */
+        max-width: none; /* Eliminar el max-width para que las tarjetas se expandan */
+        margin: 0; /* Eliminar margen para que el grid ocupe el ancho completo */
+        background-color: transparent; /* Fondo transparente para que el body defina el color */
+        box-shadow: none; /* Quitamos sombra si la tenía por defecto el content-wrapper */
+        border-radius: 0; /* Quitamos border-radius si lo tenía */
+    }
+
+    /* Título principal de la página, como el que se ve en la primera imagen */
+    .page-title-bar-secondary {
+        background-color: var(--color-fondo-sidebar); /* Fondo claro en modo claro, oscuro en modo oscuro */
+        color: var(--color-texto-principal);
+        padding: 15px 20px;
+        text-align: left;
+        margin-bottom: 25px;
+        box-shadow: var(--sombra);
+        border-radius: 8px; /* Bordes ligeramente redondeados */
+        border: 1px solid var(--color-borde);
+        max-width: 1000px; /* Un ancho máximo para el contenedor de las tarjetas */
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .page-title-bar-secondary h1 {
+        margin: 0;
+        font-size: 1.8em;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    /* Contenedor para el grid de tarjetas */
+    .cards-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); /* 2 columnas en pantallas grandes, 1 en pequeñas */
+        gap: 20px;
+        margin-bottom: 20px;
+        max-width: 1000px; /* Un ancho máximo para el contenedor de las tarjetas */
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Estilo base para cada tarjeta */
+    .info-card {
+        background-color: #555555; /* Fondo gris oscuro de las tarjetas en las imágenes */
+        color: #ffffff; /* Texto blanco por defecto en las tarjetas */
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    }
+
+    /* Adaptación del color de la tarjeta para dark-mode si fuera necesario, 
+       pero las imágenes sugieren un gris oscuro consistente */
+    body.dark-mode .info-card {
+        background-color: #4a4a4a; /* Ligeramente diferente si quieres */
+    }
+
+    /* Encabezado de la tarjeta (el área con icono y título) */
+    .card-header-secondary {
+        background-color: #444444; /* Un gris más oscuro para el encabezado de la tarjeta */
+        padding: 15px 20px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Separador sutil */
+    }
+
+    body.dark-mode .card-header-secondary {
+        background-color: #3a3a3a;
+    }
+
+    .card-header-secondary h2 {
+        margin: 0;
+        font-size: 1.2em;
+        font-weight: 600;
+        color: #ffffff; /* Título siempre blanco */
+    }
+
+    .card-icon {
+        color: #ffffff; /* Iconos siempre blancos */
+        font-size: 1.3em;
+    }
+
+    /* Contenido de la tarjeta */
+    .card-content-secondary {
+        padding: 20px;
+        flex-grow: 1; /* Para que el contenido ocupe el espacio disponible */
+    }
+
+    .card-content-secondary p {
+        margin-bottom: 10px;
+        line-height: 1.6;
+        color: #e0e0e0; /* Un blanco un poco menos brillante para el texto */
+    }
+
+    .card-content-secondary ul {
+        list-style: none; /* Quitamos los bullets por defecto */
+        padding-left: 0;
+        margin: 0;
+    }
+
+    .card-content-secondary li {
+        margin-bottom: 8px;
+        position: relative;
+        padding-left: 20px; /* Espacio para un bullet personalizado */
+        color: #e0e0e0;
+    }
+
+    /* Bullet personalizado para las listas */
+    .card-content-secondary li::before {
+        content: "\2022"; /* Carácter de bullet */
+        color: #ffffff; /* Color del bullet */
+        position: absolute;
+        left: 0;
+        font-size: 1.2em;
+        line-height: 1;
+    }
+
+    /* Estilo para enlaces dentro del contenido de las tarjetas */
+    .inline-link {
+        color: var(--color-primario); /* Usa el color primario para los enlaces */
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .inline-link:hover {
+        text-decoration: underline;
+    }
+
+    /* Tarjeta de ancho completo (Empresas clave) */
+    .full-width-card {
+        grid-column: 1 / -1; /* Ocupa todas las columnas disponibles en el grid */
+    }
+
+    /* Media Queries para responsividad */
+    @media (max-width: 900px) {
+        .cards-grid {
+            grid-template-columns: 1fr; /* Una sola columna en pantallas más pequeñas */
+        }
+        .wide-card {
+            max-width: 500px; /* Limitar el ancho de las tarjetas en pantallas medianas */
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .page-title-bar-secondary {
+            max-width: 500px;
+        }
+        .full-width-card {
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+            grid-column: unset; /* Quitar la configuración de ancho completo para que se comporte como las demás */
+        }
+    }
+
+    @media (max-width: 600px) {
+        .page-title-bar-secondary h1 {
+            font-size: 1.5em;
+        }
+        .card-header-secondary h2 {
+            font-size: 1.1em;
+        }
+    }
+</style>
